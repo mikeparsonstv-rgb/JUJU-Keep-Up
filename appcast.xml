@@ -7,6 +7,22 @@
     <language>en</language>
     <!-- ITEMS -->
     <item>
+      <title>Version 0.6.1 (7)</title>
+      <pubDate>Fri, 18 Dec 2026 22:20:12 GMT</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>0.6.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Fixes</h3>
+<ul>
+<li>The Installed / Updates tabs and the light/dark switch respond to clicks again (they had moved into the title bar, where macOS keeps the clicks for itself).</li>
+<li>The phone page starts even when its usual port is busy.</li>
+<li>Only one copy of Keep Up runs at a time: opening it again quits the older copy, so two copies never share the same saved state.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/mikeparsonstv-rgb/JUJU-Keep-Up/releases/download/v0.6.1-7/JUJU-Keep-Up-0.6.1-7.zip" type="application/octet-stream" sparkle:edSignature="g586zQvCW9CmY3lRYaMuVkPezo7enSRq6QVFGo2q/2vkptGlVAmcvXE7jBdu9G3xdqTGHLB3f4gW0PoodHKnDA==" length="15141273"/>
+    </item>
+    <item>
       <title>Version 0.6.0 (6)</title>
       <pubDate>Fri, 18 Dec 2026 22:09:22 GMT</pubDate>
       <sparkle:version>6</sparkle:version>
