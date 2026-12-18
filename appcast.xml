@@ -7,6 +7,21 @@
     <language>en</language>
     <!-- ITEMS -->
     <item>
+      <title>Version 0.6.2 (8)</title>
+      <pubDate>Fri, 18 Dec 2026 23:41:00 GMT</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>0.6.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>New</h3>
+<ul>
+<li>**Update Report as a PDF.** File ▸ Export Report… (⇧⌘P) saves an A4 report of every update waiting on this Mac: what needs attention first (security fixes, new major versions), how each update arrives, its size and what&#x27;s in it, the updates still settling, and what Keep Up did and didn&#x27;t do. It opens in Preview when it&#x27;s saved.</li>
+<li>The Suites page&#x27;s spreadsheet of every Mac&#x27;s apps is now &quot;Export Suite Report…&quot;.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/mikeparsonstv-rgb/JUJU-Keep-Up/releases/download/v0.6.2-8/JUJU-Keep-Up-0.6.2-8.zip" type="application/octet-stream" sparkle:edSignature="6tPXWtFZ6z266Eba4qTh/ALCtuZ7DJft1yOeUBGZ9tAXjFNGEc6LV8J/oHCEJERNCNgnQdZgO+idR21ou+/sCQ==" length="15273993"/>
+    </item>
+    <item>
       <title>Version 0.6.1 (7)</title>
       <pubDate>Fri, 18 Dec 2026 22:20:12 GMT</pubDate>
       <sparkle:version>7</sparkle:version>
