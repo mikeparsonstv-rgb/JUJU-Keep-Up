@@ -6,5 +6,25 @@
     <description>Updates for JUJU Keep Up (direct download, beta).</description>
     <language>en</language>
     <!-- ITEMS -->
+    <item>
+      <title>Version 0.6.0 (6)</title>
+      <pubDate>Fri, 18 Dec 2026 22:09:22 GMT</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>First test release</h3>
+<ul>
+<li>Every app on your Mac in one place, on shelves for the kind of work it does: edit, VFX, audio, camera, DIT, AI, and your own JUJU apps.</li>
+<li>All updates shows what&#x27;s waiting, how each one arrives, and what a run will cost: download size, time, and how many need you.</li>
+<li>Hands each update to the tool that owns it (Homebrew, the App Store, the maker&#x27;s own app or website). Keep Up never installs anything itself.</li>
+<li>Safety net: project locks, kept copies of the last version, and a Put Back for when an update goes wrong.</li>
+<li>Security flags: known exploited holes, unsigned or unexpected-signer updates, and makers&#x27; security fixes.</li>
+<li>Plug-in versions for Boris FX, Maxon, iZotope, Softube, Soundtoys and Native Instruments.</li>
+<li>Keep Up now updates itself: App menu ▸ Check for Keep Up Updates…</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/mikeparsonstv-rgb/JUJU-Keep-Up/releases/download/v0.6.0-6/JUJU-Keep-Up-0.6.0-6.zip" type="application/octet-stream" sparkle:edSignature="EeKexRK4aQXbQWMYngJLEw8/Voew5v1/BOcM4hFVjaPbCXCfTVAWRx7hMg0XRYsk9dRwOax42b3HxnuUgLcIDQ==" length="15136394"/>
+    </item>
   </channel>
 </rss>
